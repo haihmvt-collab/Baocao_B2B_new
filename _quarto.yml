@@ -34,7 +34,7 @@ format:
           </style>
           <script>
             (function () {
-              var FN = '/.netlify/functions/run-build';
+              var FN = '/api/run-build';
               var CHECK_INTERVAL = 60000;   // bình thường: kiểm tra 60s/lần
               var FAST_INTERVAL  = 15000;   // khi đang chạy: 15s/lần
               var initialBuild = null, timer = null, timerMs = 0;
